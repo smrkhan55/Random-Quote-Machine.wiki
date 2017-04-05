@@ -2,7 +2,7 @@ Welcome to the Random-Quote-Machine wiki!
 
 **Objective:**
 
-Build a CodePen.io app that successfully reverse-engineers this:[Random Quote Machine](https://codepen.io/leesharma/pen/OVvMVm)
+Build a CodePen.io app that successfully reverse-engineers this:[Random Quote Machine](https://codepen.io/freeCodeCamp/pen/ONjoLe)
 
 **Rules:**
 
